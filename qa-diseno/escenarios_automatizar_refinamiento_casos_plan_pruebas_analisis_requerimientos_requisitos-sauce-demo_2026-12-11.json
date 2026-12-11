@@ -1,0 +1,86 @@
+{
+  "etapa": "diseno",
+  "origen": "C:\\Sauce-Demo\\qa-refinamiento\\refinamiento_casos_plan_pruebas_analisis_requerimientos_requisitos-sauce-demo_2026-12-11_2026-12-11.md",
+  "fecha": "2026-12-11",
+  "gate_humano": {
+    "estado": "completado",
+    "decisiones_registradas": 5
+  },
+  "resumen": {
+    "casos_evaluados": 7,
+    "propuestos": 5,
+    "aprobados": 5,
+    "rechazados": 0,
+    "pendientes": 0,
+    "no_elegibles": 2
+  },
+  "escenarios": [
+    {
+      "id": "ESC-001",
+      "casos_origen": ["CP-001"],
+      "prioridad": "Alta",
+      "criterio": "Los cuatro criterios fijos: resultado observable y determinista; datos sintéticos sin credenciales reales; sin dependencia de hallazgo abierto; flujo declarado «Inicio de sesión (principal)» (§3).",
+      "estado": "aprobado",
+      "decisor": "Usuario del piloto",
+      "fecha_decision": "2026-12-11",
+      "motivo_rechazo": "No declarado"
+    },
+    {
+      "id": "ESC-002",
+      "casos_origen": ["CP-002"],
+      "prioridad": "Alta",
+      "criterio": "Los cuatro criterios fijos: resultado observable y determinista; datos sintéticos sin credenciales reales; sin dependencia de hallazgo abierto; flujo declarado «Inicio de sesión (principal)» (§3).",
+      "estado": "aprobado",
+      "decisor": "Usuario del piloto",
+      "fecha_decision": "2026-12-11",
+      "motivo_rechazo": "No declarado"
+    },
+    {
+      "id": "ESC-003",
+      "casos_origen": ["CP-003"],
+      "prioridad": "Alta",
+      "criterio": "Los cuatro criterios fijos: resultado observable y determinista; datos sintéticos sin credenciales reales; sin dependencia de hallazgo abierto; flujo declarado «Inicio de sesión (principal)» (§3).",
+      "estado": "aprobado",
+      "decisor": "Usuario del piloto",
+      "fecha_decision": "2026-12-11",
+      "motivo_rechazo": "No declarado"
+    },
+    {
+      "id": "ESC-004",
+      "casos_origen": ["CP-004"],
+      "prioridad": "Alta",
+      "criterio": "Los cuatro criterios fijos: resultado observable y determinista; datos sintéticos sin credenciales reales; sin dependencia de hallazgo abierto (GAP-001 citado como origen no se aserta: no se verifica precio); flujo declarado «Selección de productos (principal)» (§3).",
+      "estado": "aprobado",
+      "decisor": "Usuario del piloto",
+      "fecha_decision": "2026-12-11",
+      "motivo_rechazo": "No declarado"
+    },
+    {
+      "id": "ESC-005",
+      "casos_origen": ["CP-005"],
+      "prioridad": "Alta",
+      "criterio": "Los cuatro criterios fijos: resultado observable y determinista; datos sintéticos sin credenciales reales; sin dependencia de hallazgo abierto (GAP-003 y GAP-004 no se asertan); flujo declarado «Checkout (principal)» (§3).",
+      "estado": "aprobado",
+      "decisor": "Usuario del piloto",
+      "fecha_decision": "2026-12-11",
+      "motivo_rechazo": "No declarado"
+    }
+  ],
+  "no_elegibles": [
+    {
+      "caso": "CP-006",
+      "criterio_incumplido": "No pertenece a un flujo declarado: el caso declara flujo No declarado y RF-03 no figura entre los flujos principales de §3 del documento de requisitos; el usuario no lo declaró al responder.",
+      "hallazgo_origen": "No declarado"
+    },
+    {
+      "caso": "CP-007",
+      "criterio_incumplido": "No pertenece a un flujo declarado: el caso declara flujo No declarado y RF-03 no figura entre los flujos principales de §3 del documento de requisitos; el usuario no lo declaró al responder.",
+      "hallazgo_origen": "No declarado"
+    }
+  ],
+  "bloqueados": [],
+  "datos_ausentes": [
+    { "dato": "Flujo declarado para RF-03 (Carrito), casos CP-006 y CP-007", "valor": "No declarado" },
+    { "dato": "context.md", "valor": "No declarado" }
+  ]
+}

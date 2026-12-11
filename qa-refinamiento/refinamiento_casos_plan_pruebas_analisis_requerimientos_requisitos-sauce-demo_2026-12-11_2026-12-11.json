@@ -1,0 +1,129 @@
+{
+  "etapa": "refinamiento",
+  "origen": "C:\\Sauce-Demo\\qa-planificacion\\plan_pruebas_analisis_requerimientos_requisitos-sauce-demo_2026-12-11.md",
+  "fecha": "2026-12-11",
+  "referencia_analisis": "C:\\Sauce-Demo\\qa-analysis\\analisis_requerimientos_requisitos-sauce-demo_2026-12-10.md",
+  "resumen": {
+    "casos_entrada": 7,
+    "casos_activos": 7,
+    "fusionados": 0,
+    "ajustados": 0,
+    "bloqueados": 0,
+    "sin_cambios": 7
+  },
+  "casos": [
+    {
+      "id": "CP-001",
+      "origen": "RF-01 / RB-01",
+      "flujo": "Inicio de sesión (principal)",
+      "prioridad": "Alta",
+      "estado": "activo",
+      "resultado_esperado": "Se muestra la página de inventario con el catálogo de productos.",
+      "nota": "Sin cambios: resultado observable y determinista; sin duplicados."
+    },
+    {
+      "id": "CP-002",
+      "origen": "RF-01",
+      "flujo": "Inicio de sesión (principal)",
+      "prioridad": "Alta",
+      "estado": "activo",
+      "resultado_esperado": "Se muestra \"Password is required\" y no se navega al inventario.",
+      "nota": "Sin cambios: mensaje y ausencia de navegación declarados en RF-01; sin duplicados."
+    },
+    {
+      "id": "CP-003",
+      "origen": "RF-01",
+      "flujo": "Inicio de sesión (principal)",
+      "prioridad": "Alta",
+      "estado": "activo",
+      "resultado_esperado": "Se muestra \"Username and password do not match any user\" y se permanece en el login.",
+      "nota": "Sin cambios: mensaje y permanencia declarados en RF-01; sin duplicados."
+    },
+    {
+      "id": "CP-004",
+      "origen": "RF-02 / GAP-001",
+      "flujo": "Selección de productos (principal)",
+      "prioridad": "Alta",
+      "estado": "activo",
+      "resultado_esperado": "El producto queda agregado: su acción \"Add to cart\" ya no está disponible para ese producto.",
+      "nota": "Sin cambios: no aserta el precio, por lo que GAP-001 (citado como origen) no bloquea el caso."
+    },
+    {
+      "id": "CP-005",
+      "origen": "RF-04",
+      "flujo": "Checkout (principal)",
+      "prioridad": "Alta",
+      "estado": "activo",
+      "resultado_esperado": "Se muestra \"Checkout: Overview\" con los productos y el total; tras finalizar, \"Checkout Complete\" confirma la compra.",
+      "nota": "Sin cambios: no aserta formato de código postal (GAP-003) ni mensajes de error por campo vacío (GAP-004)."
+    },
+    {
+      "id": "CP-006",
+      "origen": "RF-03",
+      "flujo": "No declarado",
+      "prioridad": "Media",
+      "estado": "activo",
+      "resultado_esperado": "El producto agregado aparece en la lista de \"Your Cart\".",
+      "nota": "Sin cambios: no aserta el detalle del carrito (AMB-002); el flujo figura como No declarado en el plan."
+    },
+    {
+      "id": "CP-007",
+      "origen": "RF-03",
+      "flujo": "No declarado",
+      "prioridad": "Media",
+      "estado": "activo",
+      "resultado_esperado": "El producto eliminado ya no aparece en la lista y el restante permanece.",
+      "nota": "Sin cambios: no aserta el detalle del carrito (AMB-002); el flujo figura como No declarado en el plan."
+    }
+  ],
+  "cambios": [
+    {
+      "id": "CP-001",
+      "accion": "mantener",
+      "motivo": "Resultado esperado observable (inventario con catálogo) y determinista; sin duplicados.",
+      "origen": "C:\\Sauce-Demo\\qa-planificacion\\plan_pruebas_analisis_requerimientos_requisitos-sauce-demo_2026-12-11.md"
+    },
+    {
+      "id": "CP-002",
+      "accion": "mantener",
+      "motivo": "Resultado esperado observable y determinista; sin duplicados.",
+      "origen": "C:\\Sauce-Demo\\qa-planificacion\\plan_pruebas_analisis_requerimientos_requisitos-sauce-demo_2026-12-11.md"
+    },
+    {
+      "id": "CP-003",
+      "accion": "mantener",
+      "motivo": "Resultado esperado observable y determinista; sin duplicados.",
+      "origen": "C:\\Sauce-Demo\\qa-planificacion\\plan_pruebas_analisis_requerimientos_requisitos-sauce-demo_2026-12-11.md"
+    },
+    {
+      "id": "CP-004",
+      "accion": "mantener",
+      "motivo": "Resultado esperado observable y determinista; el hallazgo GAP-001 citado como origen no afecta la aserción (no se aserta precio).",
+      "origen": "C:\\Sauce-Demo\\qa-planificacion\\plan_pruebas_analisis_requerimientos_requisitos-sauce-demo_2026-12-11.md"
+    },
+    {
+      "id": "CP-005",
+      "accion": "mantener",
+      "motivo": "Resultado esperado observable y determinista; sin duplicados.",
+      "origen": "C:\\Sauce-Demo\\qa-planificacion\\plan_pruebas_analisis_requerimientos_requisitos-sauce-demo_2026-12-11.md"
+    },
+    {
+      "id": "CP-006",
+      "accion": "mantener",
+      "motivo": "Resultado esperado observable y determinista; sin duplicados.",
+      "origen": "C:\\Sauce-Demo\\qa-planificacion\\plan_pruebas_analisis_requerimientos_requisitos-sauce-demo_2026-12-11.md"
+    },
+    {
+      "id": "CP-007",
+      "accion": "mantener",
+      "motivo": "Resultado esperado observable y determinista; sin duplicados.",
+      "origen": "C:\\Sauce-Demo\\qa-planificacion\\plan_pruebas_analisis_requerimientos_requisitos-sauce-demo_2026-12-11.md"
+    }
+  ],
+  "bloqueados": [],
+  "datos_ausentes": [
+    { "dato": "context.md", "valor": "No declarado" },
+    { "dato": "Flujo declarado para RF-03 (Carrito), casos CP-006 y CP-007", "valor": "No declarado" },
+    { "dato": "Resolución de los hallazgos abiertos GAP-001, GAP-002, GAP-003, GAP-004, AMB-001 y AMB-002", "valor": "No declarado" }
+  ]
+}

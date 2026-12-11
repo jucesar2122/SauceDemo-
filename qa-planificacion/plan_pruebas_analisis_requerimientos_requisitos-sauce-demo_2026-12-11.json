@@ -1,0 +1,135 @@
+{
+  "etapa": "planificacion",
+  "origen": {
+    "informe": "C:\\Sauce-Demo\\qa-analysis\\analisis_requerimientos_requisitos-sauce-demo_2026-12-10.md",
+    "veredicto": "Requiere Aclaración del Negocio"
+  },
+  "fecha": "2026-12-11",
+  "contexto": "No declarado",
+  "alcance": {
+    "includo": [
+      { "elemento": "RF-01 Inicio de sesión (flujo principal declarado en §3)", "origen": "RF-01 / RB-01" },
+      { "elemento": "RF-02 Selección de productos (flujo principal declarado en §3)", "origen": "RF-02 / GAP-001" },
+      { "elemento": "RF-03 Carrito", "origen": "RF-03" },
+      { "elemento": "RF-04 Checkout (flujo principal declarado en §3)", "origen": "RF-04" },
+      { "elemento": "RF-05 Sesión (bloqueado por AMB-001, ver pendientes)", "origen": "AMB-001" }
+    ],
+    "excluido": [
+      { "elemento": "Pagos reales con tarjeta", "motivo": "Declarado fuera de alcance en §1 «Fuera de alcance» del documento de requisitos." },
+      { "elemento": "Creación de cuentas por parte del usuario", "motivo": "Declarado fuera de alcance en §1 «Fuera de alcance» del documento de requisitos." }
+    ]
+  },
+  "estrategia": {
+    "enfoque": "No declarado",
+    "justificacion": "No declarado",
+    "priorizacion": "Regla fija de la sección 3.5 del SKILL.md (Alta: flujo principal declarado o hallazgo Alta/Crítico; Media: flujo secundario declarado o hallazgo Media; Baja: resto).",
+    "datos": "sintéticos",
+    "restricciones": "No declarado"
+  },
+  "resumen": {
+    "casos_total": 7,
+    "prioridad_alta": 5,
+    "prioridad_media": 2,
+    "prioridad_baja": 0,
+    "pendientes": 4
+  },
+  "casos": [
+    {
+      "id": "CP-001",
+      "origen": "RF-01 / RB-01",
+      "flujo": "Inicio de sesión (principal)",
+      "prioridad": "Alta",
+      "precondiciones": ["Usuario con credenciales válidas (sintético)."],
+      "pasos": ["1. Abrir el login.", "2. Ingresar usuario y contraseña.", "3. Presionar \"Login\"."],
+      "resultado_esperado": "Se muestra la página de inventario con el catálogo de productos.",
+      "datos": "Sintéticos: usuario `standard_user`, contraseña `secret_sauce`."
+    },
+    {
+      "id": "CP-002",
+      "origen": "RF-01",
+      "flujo": "Inicio de sesión (principal)",
+      "prioridad": "Alta",
+      "precondiciones": ["Formulario con el usuario completado y la contraseña vacía."],
+      "pasos": ["1. Dejar la contraseña vacía.", "2. Presionar \"Login\"."],
+      "resultado_esperado": "Se muestra \"Password is required\" y no se navega al inventario.",
+      "datos": "Sintéticos: usuario `standard_user`."
+    },
+    {
+      "id": "CP-003",
+      "origen": "RF-01",
+      "flujo": "Inicio de sesión (principal)",
+      "prioridad": "Alta",
+      "precondiciones": ["Datos sintéticos que no coinciden con ningún usuario."],
+      "pasos": ["1. Ingresar usuario inexistente y contraseña.", "2. Presionar \"Login\"."],
+      "resultado_esperado": "Se muestra \"Username and password do not match any user\" y se permanece en el login.",
+      "datos": "Sintéticos: usuario `usuario_inexistente_piloto`, contraseña `clave_sintetica`."
+    },
+    {
+      "id": "CP-004",
+      "origen": "RF-02 / GAP-001",
+      "flujo": "Selección de productos (principal)",
+      "prioridad": "Alta",
+      "precondiciones": ["Sesión iniciada en el inventario."],
+      "pasos": ["1. Elegir un producto.", "2. Presionar \"Add to cart\"."],
+      "resultado_esperado": "El producto queda agregado: su acción \"Add to cart\" ya no está disponible para ese producto.",
+      "datos": "Sintéticos: producto «Sauce Labs Backpack»."
+    },
+    {
+      "id": "CP-005",
+      "origen": "RF-04",
+      "flujo": "Checkout (principal)",
+      "prioridad": "Alta",
+      "precondiciones": ["Sesión iniciada.", "Carrito con un producto agregado."],
+      "pasos": ["1. Abrir \"Your Cart\".", "2. Presionar Checkout.", "3. Completar nombre, apellido y código postal.", "4. Continuar a \"Checkout: Overview\".", "5. Finalizar."],
+      "resultado_esperado": "Se muestra \"Checkout: Overview\" con los productos y el total; tras finalizar, \"Checkout Complete\" confirma la compra.",
+      "datos": "Sintéticos: nombre «Prueba», apellido «Piloto», código postal «12345»."
+    },
+    {
+      "id": "CP-006",
+      "origen": "RF-03",
+      "flujo": "No declarado",
+      "prioridad": "Media",
+      "precondiciones": ["Sesión iniciada.", "Carrito con un producto agregado."],
+      "pasos": ["1. Abrir \"Your Cart\"."],
+      "resultado_esperado": "El producto agregado aparece en la lista de \"Your Cart\".",
+      "datos": "Sintéticos: producto «Sauce Labs Backpack»."
+    },
+    {
+      "id": "CP-007",
+      "origen": "RF-03",
+      "flujo": "No declarado",
+      "prioridad": "Media",
+      "precondiciones": ["Sesión iniciada.", "Carrito con dos productos agregados."],
+      "pasos": ["1. Abrir \"Your Cart\".", "2. Eliminar un producto."],
+      "resultado_esperado": "El producto eliminado ya no aparece en la lista y el restante permanece.",
+      "datos": "Sintéticos: productos «Sauce Labs Backpack» y «Sauce Labs Bike Light»."
+    }
+  ],
+  "pendientes": [
+    {
+      "id_origen": "GAP-002",
+      "descripcion": "RF-03: no se declara el comportamiento del carrito vacío.",
+      "motivo": "Sin requisito declarado: escribir el caso exigiría inventar qué ve el usuario."
+    },
+    {
+      "id_origen": "GAP-003",
+      "descripcion": "RF-04: el código postal no declara formato ni límite.",
+      "motivo": "No hay criterio observable: asertar el formato sería completar el requisito por cuenta propia."
+    },
+    {
+      "id_origen": "GAP-004",
+      "descripcion": "RF-04: no se declaran mensajes de error por campo obligatorio vacío.",
+      "motivo": "El resultado esperado del caso de validación dependería de un mensaje que el documento no declara."
+    },
+    {
+      "id_origen": "AMB-001",
+      "descripcion": "RF-05: contradicción entre sesión permanente y caducidad a 30 minutos.",
+      "motivo": "Ambigüedad abierta de impacto Alto: sin aclaración del negocio no existe resultado esperado determinista."
+    }
+  ],
+  "datos_ausentes": [
+    { "dato": "context.md", "valor": "No declarado" },
+    { "dato": "Enfoque de prueba declarado por el usuario", "valor": "No declarado" },
+    { "dato": "Restricciones de ejecución (navegadores, dispositivos)", "valor": "No declarado" }
+  ]
+}

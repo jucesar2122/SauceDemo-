@@ -1,0 +1,77 @@
+{
+  "etapa": "ejecucion",
+  "suite": "No disponible: sin implementación",
+  "entorno": "No declarado",
+  "alcance": "todos",
+  "intento": 1,
+  "fecha": "2026-12-11",
+  "log": "No disponible",
+  "resumen": {
+    "alcance_total": 5,
+    "pass": 0,
+    "fail": 0,
+    "error": 0,
+    "blocked": 5,
+    "duracion_total": "No declarado"
+  },
+  "resultados": [
+    {
+      "escenario": "ESC-001",
+      "prueba": "No disponible: sin implementación",
+      "resultado": "BLOCKED",
+      "intento": 1,
+      "duracion_seg": null,
+      "evidencia": "No disponible",
+      "nota": "No disponible: sin implementación"
+    },
+    {
+      "escenario": "ESC-002",
+      "prueba": "No disponible: sin implementación",
+      "resultado": "BLOCKED",
+      "intento": 1,
+      "duracion_seg": null,
+      "evidencia": "No disponible",
+      "nota": "No disponible: sin implementación"
+    },
+    {
+      "escenario": "ESC-003",
+      "prueba": "No disponible: sin implementación",
+      "resultado": "BLOCKED",
+      "intento": 1,
+      "duracion_seg": null,
+      "evidencia": "No disponible",
+      "nota": "No disponible: sin implementación"
+    },
+    {
+      "escenario": "ESC-004",
+      "prueba": "No disponible: sin implementación",
+      "resultado": "BLOCKED",
+      "intento": 1,
+      "duracion_seg": null,
+      "evidencia": "No disponible",
+      "nota": "No disponible: sin implementación"
+    },
+    {
+      "escenario": "ESC-005",
+      "prueba": "No disponible: sin implementación",
+      "resultado": "BLOCKED",
+      "intento": 1,
+      "duracion_seg": null,
+      "evidencia": "No disponible",
+      "nota": "No disponible: sin implementación"
+    }
+  ],
+  "intentos_previos": [],
+  "incidencias": [
+    {
+      "descripcion": "Sin implementación en la etapa 05: no se lanzó ningún comando (excepción BLOCKED de la sección 2, fila «Ruta de la suite implementada»).",
+      "escenarios_afectados": ["ESC-001", "ESC-002", "ESC-003", "ESC-004", "ESC-005"],
+      "categorias": ["BLOCKED"]
+    }
+  ],
+  "datos_ausentes": [
+    { "dato": "Entorno (nombre y URL o ruta)", "valor": "No declarado" },
+    { "dato": "Comando o ejecutor de la suite", "valor": "No declarado" },
+    { "dato": "Duración total", "valor": "No declarado" }
+  ]
+}

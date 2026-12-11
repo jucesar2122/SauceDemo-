@@ -1,0 +1,38 @@
+{
+  "etapa": "discovery",
+  "directorio": "C:\\Sauce-Demo",
+  "fecha": "2026-12-10",
+  "contexto": {
+    "ruta": "No declarado",
+    "leido": false
+  },
+  "resumen": {
+    "documentos": 0,
+    "candidatos": 0,
+    "artefactos_qa": 0,
+    "faltantes": 2,
+    "no_disponibles": 0,
+    "no_verificados": 0,
+    "total_elementos": 2
+  },
+  "inventario": [],
+  "candidatos": [],
+  "artefactos_qa": [],
+  "huecos": [
+    {
+      "elemento": "C:\\Sauce-Demo\\context.md",
+      "estado": "Faltante",
+      "nota": "No existe en el directorio ni en su carpeta padre (C:\\)."
+    },
+    {
+      "elemento": "C:\\Sauce-Demo\\*.md (documento funcional)",
+      "estado": "Faltante",
+      "nota": "El directorio contiene solo codigo y assets: index.html, manifest.json, favicon.ico, icon-192x192.png, assets/index-_YRElQXA.js, assets/index-aSZoiKGF.css."
+    }
+  ],
+  "discrepancias": [],
+  "datos_ausentes": [
+    { "dato": "Documento funcional", "valor": "No declarado" },
+    { "dato": "context.md", "valor": "No declarado" }
+  ]
+}

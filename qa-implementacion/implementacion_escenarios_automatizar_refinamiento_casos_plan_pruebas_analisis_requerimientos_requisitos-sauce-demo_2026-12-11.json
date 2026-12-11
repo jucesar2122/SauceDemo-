@@ -1,0 +1,93 @@
+{
+  "etapa": "implementacion",
+  "origen": "C:\\Sauce-Demo\\qa-diseno\\escenarios_automatizar_refinamiento_casos_plan_pruebas_analisis_requerimientos_requisitos-sauce-demo_2026-12-11.json",
+  "herramienta": "Python 3.15.2 (unittest)",
+  "suite": "C:\\Sauce-Demo",
+  "fecha": "2026-12-11",
+  "resumen": {
+    "aprobados": 5,
+    "implementados": 0,
+    "no_implementados": 5,
+    "secretos_sustituidos": 0
+  },
+  "mapeo": [
+    {
+      "escenario": "ESC-001",
+      "casos_origen": ["CP-001"],
+      "archivo": "No declarado",
+      "identificador": "No declarado",
+      "herramienta": "Python 3.15.2 (unittest)",
+      "estado": "no implementado",
+      "motivo": "No hay pruebas implementadas en el proyecto: no existe ninguna suite de pruebas en C:\\Sauce-Demo, por lo que no se escribió código de pruebas en esta etapa (la escritura de pruebas está fuera del alcance de la skill)."
+    },
+    {
+      "escenario": "ESC-002",
+      "casos_origen": ["CP-002"],
+      "archivo": "No declarado",
+      "identificador": "No declarado",
+      "herramienta": "Python 3.15.2 (unittest)",
+      "estado": "no implementado",
+      "motivo": "No hay pruebas implementadas en el proyecto: no existe ninguna suite de pruebas en C:\\Sauce-Demo, por lo que no se escribió código de pruebas en esta etapa (la escritura de pruebas está fuera del alcance de la skill)."
+    },
+    {
+      "escenario": "ESC-003",
+      "casos_origen": ["CP-003"],
+      "archivo": "No declarado",
+      "identificador": "No declarado",
+      "herramienta": "Python 3.15.2 (unittest)",
+      "estado": "no implementado",
+      "motivo": "No hay pruebas implementadas en el proyecto: no existe ninguna suite de pruebas en C:\\Sauce-Demo, por lo que no se escribió código de pruebas en esta etapa (la escritura de pruebas está fuera del alcance de la skill)."
+    },
+    {
+      "escenario": "ESC-004",
+      "casos_origen": ["CP-004"],
+      "archivo": "No declarado",
+      "identificador": "No declarado",
+      "herramienta": "Python 3.15.2 (unittest)",
+      "estado": "no implementado",
+      "motivo": "No hay pruebas implementadas en el proyecto: no existe ninguna suite de pruebas en C:\\Sauce-Demo, por lo que no se escribió código de pruebas en esta etapa (la escritura de pruebas está fuera del alcance de la skill)."
+    },
+    {
+      "escenario": "ESC-005",
+      "casos_origen": ["CP-005"],
+      "archivo": "No declarado",
+      "identificador": "No declarado",
+      "herramienta": "Python 3.15.2 (unittest)",
+      "estado": "no implementado",
+      "motivo": "No hay pruebas implementadas en el proyecto: no existe ninguna suite de pruebas en C:\\Sauce-Demo, por lo que no se escribió código de pruebas en esta etapa (la escritura de pruebas está fuera del alcance de la skill)."
+    }
+  ],
+  "no_implementados": [
+    {
+      "escenario": "ESC-001",
+      "motivo": "No hay pruebas implementadas en el proyecto: no existe ninguna suite de pruebas en C:\\Sauce-Demo, por lo que no se escribió código de pruebas en esta etapa (la escritura de pruebas está fuera del alcance de la skill)."
+    },
+    {
+      "escenario": "ESC-002",
+      "motivo": "No hay pruebas implementadas en el proyecto: no existe ninguna suite de pruebas en C:\\Sauce-Demo, por lo que no se escribió código de pruebas en esta etapa (la escritura de pruebas está fuera del alcance de la skill)."
+    },
+    {
+      "escenario": "ESC-003",
+      "motivo": "No hay pruebas implementadas en el proyecto: no existe ninguna suite de pruebas en C:\\Sauce-Demo, por lo que no se escribió código de pruebas en esta etapa (la escritura de pruebas está fuera del alcance de la skill)."
+    },
+    {
+      "escenario": "ESC-004",
+      "motivo": "No hay pruebas implementadas en el proyecto: no existe ninguna suite de pruebas en C:\\Sauce-Demo, por lo que no se escribió código de pruebas en esta etapa (la escritura de pruebas está fuera del alcance de la skill)."
+    },
+    {
+      "escenario": "ESC-005",
+      "motivo": "No hay pruebas implementadas en el proyecto: no existe ninguna suite de pruebas en C:\\Sauce-Demo, por lo que no se escribió código de pruebas en esta etapa (la escritura de pruebas está fuera del alcance de la skill)."
+    }
+  ],
+  "secretos": [],
+  "convenciones": [
+    {
+      "convencion": "Sin convenciones observadas: no existe suite de pruebas en la ruta declarada",
+      "evidencia": "No disponible"
+    }
+  ],
+  "datos_ausentes": [
+    { "dato": "Lenguaje y convenciones de la suite", "valor": "No declarado" },
+    { "dato": "Datos de prueba", "valor": "No declarado" }
+  ]
+}
