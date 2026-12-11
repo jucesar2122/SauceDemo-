@@ -118,7 +118,7 @@ RF-01..RF-05  →  CP-001..CP-007  →  ESC-001..ESC-005  →  tests\e2e.spec.ts
 ## Autor
 
 **Julio Delamar** — QA Engineer
-Taller de TesteandoYa LLC
+Taller TesteandoYa LLC
 Especialidad: Automatización E2E, Shift-Left Testing & Playwright
 
 *Piloto ejecutado con el [Framework agnóstico del ciclo de QA](https://github.com/jucesar2122/Framework-agnostico-qa) (10 skills certificadas con SQAF, 0 ERROR/CRITICAL en 2 rondas).*
