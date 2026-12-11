@@ -1,8 +1,8 @@
 # Pilot: ciclo de QA completo (00–09) sobre Sauce Demo
 
 Este repositorio contiene la **práctica de punta a punta de un ciclo de QA** ejecutado con el
-[Framework agnóstico del ciclo de QA](https://github.com/) sobre el proyecto de prueba
-[Sauce Demo](https://saucedemo.com).
+[Framework agnóstico del ciclo de QA](https://github.com/jucesar2122/Framework-agnostico-qa)
+sobre el proyecto de prueba [Sauce Demo](https://saucedemo.com).
 
 Todo el proceso está documentado: desde el descubrimiento del proyecto hasta la retrospectiva.
 Cada etapa dejó su evidencia en `.md` (legible) y `.json` (estructurado) y su resultado de QA gate.
@@ -89,5 +89,10 @@ RF-01..RF-05  →  CP-001..CP-007  →  ESC-001..ESC-005  →  no implementado
 
 ---
 
-*Piloto ejecutado con el Framework agnóstico del ciclo de QA (10 skills certificadas con SQAF,
-0 ERROR/CRITICAL en 2 rondas).*
+## Autor
+
+**Julio Delamar** — QA Engineer
+Taller de TesteandoYa LLC
+Especialidad: Automatización E2E, Shift-Left Testing & Playwright
+
+*Piloto ejecutado con el [Framework agnóstico del ciclo de QA](https://github.com/jucesar2122/Framework-agnostico-qa) (10 skills certificadas con SQAF, 0 ERROR/CRITICAL en 2 rondas).*
