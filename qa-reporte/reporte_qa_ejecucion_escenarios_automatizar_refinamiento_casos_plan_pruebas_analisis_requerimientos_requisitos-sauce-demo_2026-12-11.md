@@ -1,74 +1,68 @@
 # Reporte de QA
 
 - **Fecha:** `2026-12-11`
-- **Registro de ejecución:** `C:\Sauce-Demo\qa-ejecucion\ejecucion_escenarios_automatizar_refinamiento_casos_plan_pruebas_analisis_requerimientos_requisitos-sauce-demo_2026-12-11.json` (intento `1`)
-- **Plan de pruebas:** `C:\Sauce-Demo\qa-planificacion\plan_pruebas_analisis_requerimientos_requisitos-sauce-demo_2026-12-11.md` | `No declarado`
-- **Informe de análisis:** `C:\Sauce-Demo\qa-analysis\analisis_requerimientos_requisitos-sauce-demo_2026-12-10.md` | `No declarado`
+- **Registro de ejecución:** `C:\Sauce-Demo\qa-ejecucion\ejecucion_escenarios_automatizar_refinamiento_casos_plan_pruebas_analisis_requerimientos_requisitos-sauce-demo.json` (intento `1`)
+- **Plan de pruebas:** `C:\Sauce-Demo\qa-planificacion\plan_pruebas_analisis_requerimientos_requisitos-sauce-demo_2026-12-11.json`
+- **Informe de análisis:** `C:\Sauce-Demo\qa-analysis\analisis_requerimientos_requisitos-sauce-demo_2026-12-10.md`
 
 ## 1. Resumen ejecutivo
 
-- **Recomendación:** `Requiere desbloqueo`
-- **Regla aplicada:** `2` (sección 3.6 del SKILL.md: ejecución con `ERROR` o `BLOCKED` mayores que 0 → `Requiere desbloqueo`; `blocked` = 5 > 0, la regla 1 no se cumple porque el veredicto de análisis es `Requiere Aclaración del Negocio`, no `Bloqueado por Gaps Críticos`).
-- Síntesis en tres frases como máximo: estado de ejecución, estado de hallazgos, principal obstáculo.
-
-Los 5 escenarios del alcance quedaron `BLOCKED` (0 % PASS) porque no existe suite de pruebas implementada. Los 8 hallazgos del análisis siguen abiertos con veredicto vigente `Requiere Aclaración del Negocio`. El principal obstáculo es la ausencia de implementación de pruebas, que impide obtener cualquier resultado PASS/FAIL.
+- **Recomendación:** `Apto para continuar`
+- **Regla aplicada:** `4` (sección 3.6 del SKILL.md: el veredicto de análisis no es `Bloqueado por Gaps Críticos` (regla 1), ERROR = 0 y BLOCKED = 0 (regla 2) y FAIL = 0 (regla 3); se aplica el caso «en cualquier otro caso»).
+- Síntesis en tres frases: la ejecución del intento 1 cerró con 5 PASS sobre 5 escenarios en alcance (100.0 %) sin FAIL, ERROR ni BLOCKED; los 8 hallazgos de análisis siguen abiertos con veredicto vigente `Requiere Aclaración del Negocio`; el principal obstáculo es la cobertura del 71.4 % frente al plan, porque CP-006 y CP-007 no tienen escenario implementado.
 
 ## 2. Métricas de ejecución
 
 | Métrica | Valor | Origen |
 |---|---|---|
-| Escenarios en alcance | `5` | registro de ejecución |
-| PASS | `0` | registro de ejecución |
-| FAIL | `0` | registro de ejecución |
-| ERROR | `0` | registro de ejecución |
-| BLOCKED | `5` | registro de ejecución |
-| % PASS | `0.0` | `pass × 100 / alcance_total` = 0 × 100 / 5 |
-| Duración total | `No declarado` \| `No declarado` | registro de ejecución (`duracion_total: "No declarado"`) |
+| Escenarios en alcance | `5` | registro de ejecución (`resumen.alcance_total`) |
+| PASS | `5` | registro de ejecución (`resumen.pass`) |
+| FAIL | `0` | registro de ejecución (`resumen.fail`) |
+| ERROR | `0` | registro de ejecución (`resumen.error`) |
+| BLOCKED | `0` | registro de ejecución (`resumen.blocked`) |
+| % PASS | `100.0` | `pass × 100 / alcance_total` = 5 × 100 / 5 |
+| Duración total | `29.3 s` | registro de ejecución (`resumen.duracion_total`) |
 
-**Integridad:** `0 + 0 + 0 + 5 = 5 = alcance_total` ✓.
+Integridad verificada: `pass + fail + error + blocked` = 5 + 0 + 0 + 0 = 5 = `alcance_total`.
 
 ## 3. Cobertura frente al plan
 
 | Métrica | Valor | Origen |
 |---|---|---|
-| Casos en el plan | `7` | plan de pruebas (`resumen.casos_total`, CP-001…CP-007) |
-| Casos con escenario implementado | `0` | mapeo de implementación (ESC-001…ESC-005 con estado `no implementado`) |
-| Cobertura | `0.0` \| `No declarado` | `casos_implementados × 100 / casos_plan` = 0 × 100 / 7 |
+| Casos en el plan | `7` | plan de pruebas (`resumen.casos_total`: CP-001..CP-007) |
+| Casos con escenario implementado | `5` | mapeo de implementación (`mapeo[].casos_origen`: CP-001..CP-005) |
+| Cobertura | `71.4` | `casos_implementados × 100 / casos_plan` = 5 × 100 / 7 |
 
-Si no hay plan: `No declarado`.
+CP-006 y CP-007 no figuran en el mapeo de implementación.
 
 ## 4. Hallazgos abiertos
 
 | ID | Tipo | Severidad / impacto | Estado | Veredicto vigente |
 |---|---|---|---|---|
-| `GAP-001` | `gap` | Media | pendiente de verificación | `Requiere Aclaración del Negocio` |
-| `GAP-002` | `gap` | Media | pendiente de verificación | `Requiere Aclaración del Negocio` |
-| `GAP-003` | `gap` | Media | pendiente de verificación | `Requiere Aclaración del Negocio` |
-| `GAP-004` | `gap` | Media | pendiente de verificación | `Requiere Aclaración del Negocio` |
-| `RSK-001` | `riesgo` | Impacto Alto (nivel Alto) | `No declarado` | `Requiere Aclaración del Negocio` |
-| `RSK-002` | `riesgo` | Impacto Medio (nivel Medio) | `No declarado` | `Requiere Aclaración del Negocio` |
-| `AMB-001` | `ambiguedad` | Impacto Alto | `No declarado` | `Requiere Aclaración del Negocio` |
-| `AMB-002` | `ambiguedad` | Impacto Medio | `No declarado` | `Requiere Aclaración del Negocio` |
+| `GAP-001` | gap | Media | pendiente de verificación | Requiere Aclaración del Negocio |
+| `GAP-002` | gap | Media | pendiente de verificación | Requiere Aclaración del Negocio |
+| `GAP-003` | gap | Media | pendiente de verificación | Requiere Aclaración del Negocio |
+| `GAP-004` | gap | Media | pendiente de verificación | Requiere Aclaración del Negocio |
+| `RSK-001` | riesgo | Alto | No declarado | Requiere Aclaración del Negocio |
+| `RSK-002` | riesgo | Medio | No declarado | Requiere Aclaración del Negocio |
+| `AMB-001` | ambiguedad | Alto | No declarado | Requiere Aclaración del Negocio |
+| `AMB-002` | ambiguedad | Medio | No declarado | Requiere Aclaración del Negocio |
 
-Si no hay informe: `No declarado`.
+Veredicto vigente tomado del informe de análisis (`veredicto`). El informe solo declara `estado` en los gaps; riesgos y ambigüedades figuran `No declarado` en esa columna.
 
 ## 5. Detalle por escenario
 
 | ESC | Resultado | Intento | Evidencia | Nota |
 |---|---|---|---|---|
-| `ESC-001` | `BLOCKED` | `1` | `No disponible` | No disponible: sin implementación |
-| `ESC-002` | `BLOCKED` | `1` | `No disponible` | No disponible: sin implementación |
-| `ESC-003` | `BLOCKED` | `1` | `No disponible` | No disponible: sin implementación |
-| `ESC-004` | `BLOCKED` | `1` | `No disponible` | No disponible: sin implementación |
-| `ESC-005` | `BLOCKED` | `1` | `No disponible` | No disponible: sin implementación |
-
-Si no hay: `Sin resultados`.
+| `ESC-001` | PASS | 1 | `C:\Sauce-Demo\qa-ejecucion\evidencia_ejecucion_intento1.log` | 3/3 pruebas (chromium, firefox, webkit); duración = suma medida de los 3 navegadores |
+| `ESC-002` | PASS | 1 | `C:\Sauce-Demo\qa-ejecucion\evidencia_ejecucion_intento1.log` | 3/3 pruebas (chromium, firefox, webkit); duración = suma medida de los 3 navegadores |
+| `ESC-003` | PASS | 1 | `C:\Sauce-Demo\qa-ejecucion\evidencia_ejecucion_intento1.log` | 3/3 pruebas (chromium, firefox, webkit); duración = suma medida de los 3 navegadores |
+| `ESC-004` | PASS | 1 | `C:\Sauce-Demo\qa-ejecucion\evidencia_ejecucion_intento1.log` | 3/3 pruebas (chromium, firefox, webkit); duración = suma medida de los 3 navegadores |
+| `ESC-005` | PASS | 1 | `C:\Sauce-Demo\qa-ejecucion\evidencia_ejecucion_intento1.log` | 3/3 pruebas (chromium, firefox, webkit); duración = suma medida de los 3 navegadores |
 
 ## 6. Datos ausentes
 
 | Dato | Valor |
 |---|---|
-| `context.md` | `No declarado` |
-| `Entorno (nombre y URL o ruta)` | `No declarado` |
-| `Comando o ejecutor de la suite` | `No declarado` |
-| `Duración total` | `No declarado` |
+| context.md | `No declarado` |
+| Alcance (declarado por el usuario) | `No declarado` |

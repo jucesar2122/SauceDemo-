@@ -1,7 +1,12 @@
 # Sitio de Sauce Demo descargado (material con copyright de Sauce Labs) — no se sube.
-# Este repositorio solo publica la evidencia del ciclo de QA (qa-* y docs) + README.
+# Este repositorio publica la evidencia del ciclo de QA (qa-* y docs), la suite E2E y el README.
 index.html
 manifest.json
 favicon.ico
 icon-192x192.png
 assets/
+
+# Suite E2E: dependencias y artefactos de ejecución (no se suben)
+node_modules/
+playwright-report/
+test-results/

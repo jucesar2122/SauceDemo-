@@ -1,0 +1,72 @@
+{
+  "etapa": "ejecucion",
+  "suite": "C:\\Sauce-Demo\\tests\\e2e.spec.ts",
+  "entorno": "https://www.saucedemo.com (sitio público de demostración de Sauce Labs)",
+  "alcance": "todos",
+  "intento": 1,
+  "fecha": "2026-12-11",
+  "log": "C:\\Sauce-Demo\\qa-ejecucion\\evidencia_ejecucion_intento1.log",
+  "resumen": {
+    "alcance_total": 5,
+    "pass": 5,
+    "fail": 0,
+    "error": 0,
+    "blocked": 0,
+    "duracion_total": "29.3 s (medida por la ejecución: 29341.213 ms según reporter)"
+  },
+  "resultados": [
+    {
+      "escenario": "ESC-001",
+      "prueba": "ESC-001 CP-001: login correcto muestra el inventario",
+      "resultado": "PASS",
+      "intento": 1,
+      "duracion_seg": 14.072,
+      "evidencia": "C:\\Sauce-Demo\\qa-ejecucion\\evidencia_ejecucion_intento1.log",
+      "nota": "3/3 pruebas (chromium, firefox, webkit); duración = suma medida de los 3 navegadores"
+    },
+    {
+      "escenario": "ESC-002",
+      "prueba": "ESC-002 CP-002: login inválido muestra mensaje de error y permanece en el login",
+      "resultado": "PASS",
+      "intento": 1,
+      "duracion_seg": 7.133,
+      "evidencia": "C:\\Sauce-Demo\\qa-ejecucion\\evidencia_ejecucion_intento1.log",
+      "nota": "3/3 pruebas (chromium, firefox, webkit); duración = suma medida de los 3 navegadores"
+    },
+    {
+      "escenario": "ESC-003",
+      "prueba": "ESC-003 CP-003: logout regresa a la pantalla de login",
+      "resultado": "PASS",
+      "intento": 1,
+      "duracion_seg": 10.178,
+      "evidencia": "C:\\Sauce-Demo\\qa-ejecucion\\evidencia_ejecucion_intento1.log",
+      "nota": "3/3 pruebas (chromium, firefox, webkit); duración = suma medida de los 3 navegadores"
+    },
+    {
+      "escenario": "ESC-004",
+      "prueba": "ESC-004 CP-004: agregar al carrito actualiza el contador",
+      "resultado": "PASS",
+      "intento": 1,
+      "duracion_seg": 6.428,
+      "evidencia": "C:\\Sauce-Demo\\qa-ejecucion\\evidencia_ejecucion_intento1.log",
+      "nota": "3/3 pruebas (chromium, firefox, webkit); duración = suma medida de los 3 navegadores"
+    },
+    {
+      "escenario": "ESC-005",
+      "prueba": "ESC-005 CP-005: quitar del carrito deja el contador vacío",
+      "resultado": "PASS",
+      "intento": 1,
+      "duracion_seg": 6.858,
+      "evidencia": "C:\\Sauce-Demo\\qa-ejecucion\\evidencia_ejecucion_intento1.log",
+      "nota": "3/3 pruebas (chromium, firefox, webkit); duración = suma medida de los 3 navegadores"
+    }
+  ],
+  "intentos_previos": [],
+  "incidencias": [],
+  "datos_ausentes": [
+    {
+      "dato": "Alcance (declarado por el usuario)",
+      "valor": "No declarado"
+    }
+  ]
+}

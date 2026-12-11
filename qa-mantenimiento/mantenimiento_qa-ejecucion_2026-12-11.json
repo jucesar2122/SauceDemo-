@@ -1,0 +1,24 @@
+{
+  "etapa": "mantenimiento",
+  "suite": "C:\\Sauce-Demo\\tests\\e2e.spec.ts",
+  "historial": "C:\\Sauce-Demo\\qa-ejecucion\\",
+  "fecha": "2026-12-11",
+  "documentos_cambio": "No declarado",
+  "retrospectiva": "No declarado",
+  "resumen": {
+    "escenarios_con_historial": 5,
+    "flaky": 0,
+    "requisitos_modificados": "No declarado",
+    "obsoletos": 0,
+    "items_total": 0
+  },
+  "items": [],
+  "flaky": [],
+  "retiradas": [],
+  "acciones_retro": [],
+  "datos_ausentes": [
+    { "dato": "Documentos de cambio", "valor": "No declarado" },
+    { "dato": "Retrospectiva (acciones ACC-nnn)", "valor": "No declarado" },
+    { "dato": "context.md", "valor": "No declarado" }
+  ]
+}

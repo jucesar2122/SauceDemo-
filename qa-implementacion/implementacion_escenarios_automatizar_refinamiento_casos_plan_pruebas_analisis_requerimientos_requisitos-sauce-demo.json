@@ -1,0 +1,89 @@
+{
+  "etapa": "implementacion",
+  "origen": "C:\\Sauce-Demo\\qa-diseno\\escenarios_automatizar_refinamiento_casos_plan_pruebas_analisis_requerimientos_requisitos-sauce-demo_2026-12-11.json",
+  "herramienta": "@playwright/test 1.66.0 (Playwright) con Node v26.13.1",
+  "suite": "C:\\Sauce-Demo\\tests\\e2e.spec.ts",
+  "fecha": "2026-12-11",
+  "resumen": {
+    "aprobados": 5,
+    "implementados": 5,
+    "no_implementados": 0,
+    "secretos_sustituidos": 0
+  },
+  "mapeo": [
+    {
+      "escenario": "ESC-001",
+      "casos_origen": ["CP-001"],
+      "archivo": "C:\\Sauce-Demo\\tests\\e2e.spec.ts",
+      "identificador": "ESC-001 CP-001: login correcto muestra el inventario",
+      "herramienta": "@playwright/test 1.66.0 (Playwright) con Node v26.13.1",
+      "estado": "implementado"
+    },
+    {
+      "escenario": "ESC-002",
+      "casos_origen": ["CP-002"],
+      "archivo": "C:\\Sauce-Demo\\tests\\e2e.spec.ts",
+      "identificador": "ESC-002 CP-002: login inválido muestra mensaje de error y permanece en el login",
+      "herramienta": "@playwright/test 1.66.0 (Playwright) con Node v26.13.1",
+      "estado": "implementado"
+    },
+    {
+      "escenario": "ESC-003",
+      "casos_origen": ["CP-003"],
+      "archivo": "C:\\Sauce-Demo\\tests\\e2e.spec.ts",
+      "identificador": "ESC-003 CP-003: logout regresa a la pantalla de login",
+      "herramienta": "@playwright/test 1.66.0 (Playwright) con Node v26.13.1",
+      "estado": "implementado"
+    },
+    {
+      "escenario": "ESC-004",
+      "casos_origen": ["CP-004"],
+      "archivo": "C:\\Sauce-Demo\\tests\\e2e.spec.ts",
+      "identificador": "ESC-004 CP-004: agregar al carrito actualiza el contador",
+      "herramienta": "@playwright/test 1.66.0 (Playwright) con Node v26.13.1",
+      "estado": "implementado"
+    },
+    {
+      "escenario": "ESC-005",
+      "casos_origen": ["CP-005"],
+      "archivo": "C:\\Sauce-Demo\\tests\\e2e.spec.ts",
+      "identificador": "ESC-005 CP-005: quitar del carrito deja el contador vacío",
+      "herramienta": "@playwright/test 1.66.0 (Playwright) con Node v26.13.1",
+      "estado": "implementado"
+    }
+  ],
+  "no_implementados": [],
+  "secretos": [],
+  "convenciones": [
+    {
+      "convencion": "Título de prueba con trazabilidad al escenario y al caso: `ESC-nnn CP-xxx` en el propio título del test",
+      "evidencia": "C:\\Sauce-Demo\\tests\\e2e.spec.ts"
+    },
+    {
+      "convencion": "Precondición de página inicial declarada en `test.beforeEach` con `page.goto('/')`",
+      "evidencia": "C:\\Sauce-Demo\\tests\\e2e.spec.ts"
+    },
+    {
+      "convencion": "Localizadores por rol/placeholder y aserciones con `expect` de Playwright (sin esperas fijas)",
+      "evidencia": "C:\\Sauce-Demo\\tests\\e2e.spec.ts"
+    },
+    {
+      "convencion": "Configuración centralizada: baseURL, proyectos chromium/firefox/webkit y reporter JSON",
+      "evidencia": "C:\\Sauce-Demo\\playwright.config.ts"
+    },
+    {
+      "convencion": "Ejecución de la suite mediante script npm `test` (`playwright test`)",
+      "evidencia": "C:\\Sauce-Demo\\package.json"
+    }
+  ],
+  "datos_ausentes": [
+    {
+      "dato": "Lenguaje y convenciones (declarados por el usuario)",
+      "valor": "No declarado"
+    },
+    {
+      "dato": "Datos de prueba (aportados por el usuario)",
+      "valor": "No declarado"
+    }
+  ]
+}

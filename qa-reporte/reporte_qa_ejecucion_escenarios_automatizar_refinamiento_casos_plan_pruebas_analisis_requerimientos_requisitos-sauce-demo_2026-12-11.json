@@ -1,48 +1,46 @@
 {
   "etapa": "reporte",
   "fecha": "2026-12-11",
-  "origen_ejecucion": "C:\\Sauce-Demo\\qa-ejecucion\\ejecucion_escenarios_automatizar_refinamiento_casos_plan_pruebas_analisis_requerimientos_requisitos-sauce-demo_2026-12-11.json",
-  "origen_plan": "C:\\Sauce-Demo\\qa-planificacion\\plan_pruebas_analisis_requerimientos_requisitos-sauce-demo_2026-12-11.md",
+  "origen_ejecucion": "C:\\Sauce-Demo\\qa-ejecucion\\ejecucion_escenarios_automatizar_refinamiento_casos_plan_pruebas_analisis_requerimientos_requisitos-sauce-demo.json",
+  "origen_plan": "C:\\Sauce-Demo\\qa-planificacion\\plan_pruebas_analisis_requerimientos_requisitos-sauce-demo_2026-12-11.json",
   "origen_analisis": "C:\\Sauce-Demo\\qa-analysis\\analisis_requerimientos_requisitos-sauce-demo_2026-12-10.md",
   "metricas": {
     "alcance_total": 5,
-    "pass": 0,
+    "pass": 5,
     "fail": 0,
     "error": 0,
-    "blocked": 5,
-    "porcentaje_pass": 0.0,
-    "duracion_total": "No declarado"
+    "blocked": 0,
+    "porcentaje_pass": 100.0,
+    "duracion_total": "29.3 s"
   },
   "cobertura": {
     "casos_plan": 7,
-    "casos_implementados": 0,
-    "porcentaje": 0.0
+    "casos_implementados": 5,
+    "porcentaje": 71.4
   },
   "hallazgos_abiertos": [
     { "id": "GAP-001", "tipo": "gap", "severidad_o_impacto": "Media", "estado": "pendiente de verificación", "veredicto_vigente": "Requiere Aclaración del Negocio" },
     { "id": "GAP-002", "tipo": "gap", "severidad_o_impacto": "Media", "estado": "pendiente de verificación", "veredicto_vigente": "Requiere Aclaración del Negocio" },
     { "id": "GAP-003", "tipo": "gap", "severidad_o_impacto": "Media", "estado": "pendiente de verificación", "veredicto_vigente": "Requiere Aclaración del Negocio" },
     { "id": "GAP-004", "tipo": "gap", "severidad_o_impacto": "Media", "estado": "pendiente de verificación", "veredicto_vigente": "Requiere Aclaración del Negocio" },
-    { "id": "RSK-001", "tipo": "riesgo", "severidad_o_impacto": "Impacto Alto (nivel Alto)", "estado": "No declarado", "veredicto_vigente": "Requiere Aclaración del Negocio" },
-    { "id": "RSK-002", "tipo": "riesgo", "severidad_o_impacto": "Impacto Medio (nivel Medio)", "estado": "No declarado", "veredicto_vigente": "Requiere Aclaración del Negocio" },
-    { "id": "AMB-001", "tipo": "ambiguedad", "severidad_o_impacto": "Impacto Alto", "estado": "No declarado", "veredicto_vigente": "Requiere Aclaración del Negocio" },
-    { "id": "AMB-002", "tipo": "ambiguedad", "severidad_o_impacto": "Impacto Medio", "estado": "No declarado", "veredicto_vigente": "Requiere Aclaración del Negocio" }
+    { "id": "RSK-001", "tipo": "riesgo", "severidad_o_impacto": "Alto", "estado": "No declarado", "veredicto_vigente": "Requiere Aclaración del Negocio" },
+    { "id": "RSK-002", "tipo": "riesgo", "severidad_o_impacto": "Medio", "estado": "No declarado", "veredicto_vigente": "Requiere Aclaración del Negocio" },
+    { "id": "AMB-001", "tipo": "ambiguedad", "severidad_o_impacto": "Alto", "estado": "No declarado", "veredicto_vigente": "Requiere Aclaración del Negocio" },
+    { "id": "AMB-002", "tipo": "ambiguedad", "severidad_o_impacto": "Medio", "estado": "No declarado", "veredicto_vigente": "Requiere Aclaración del Negocio" }
   ],
   "recomendacion": {
-    "valor": "Requiere desbloqueo",
-    "regla_aplicada": 2
+    "valor": "Apto para continuar",
+    "regla_aplicada": 4
   },
   "detalle_escenarios": [
-    { "escenario": "ESC-001", "resultado": "BLOCKED", "intento": 1, "evidencia": "No disponible", "nota": "No disponible: sin implementación" },
-    { "escenario": "ESC-002", "resultado": "BLOCKED", "intento": 1, "evidencia": "No disponible", "nota": "No disponible: sin implementación" },
-    { "escenario": "ESC-003", "resultado": "BLOCKED", "intento": 1, "evidencia": "No disponible", "nota": "No disponible: sin implementación" },
-    { "escenario": "ESC-004", "resultado": "BLOCKED", "intento": 1, "evidencia": "No disponible", "nota": "No disponible: sin implementación" },
-    { "escenario": "ESC-005", "resultado": "BLOCKED", "intento": 1, "evidencia": "No disponible", "nota": "No disponible: sin implementación" }
+    { "escenario": "ESC-001", "resultado": "PASS", "intento": 1, "evidencia": "C:\\Sauce-Demo\\qa-ejecucion\\evidencia_ejecucion_intento1.log", "nota": "3/3 pruebas (chromium, firefox, webkit); duración = suma medida de los 3 navegadores" },
+    { "escenario": "ESC-002", "resultado": "PASS", "intento": 1, "evidencia": "C:\\Sauce-Demo\\qa-ejecucion\\evidencia_ejecucion_intento1.log", "nota": "3/3 pruebas (chromium, firefox, webkit); duración = suma medida de los 3 navegadores" },
+    { "escenario": "ESC-003", "resultado": "PASS", "intento": 1, "evidencia": "C:\\Sauce-Demo\\qa-ejecucion\\evidencia_ejecucion_intento1.log", "nota": "3/3 pruebas (chromium, firefox, webkit); duración = suma medida de los 3 navegadores" },
+    { "escenario": "ESC-004", "resultado": "PASS", "intento": 1, "evidencia": "C:\\Sauce-Demo\\qa-ejecucion\\evidencia_ejecucion_intento1.log", "nota": "3/3 pruebas (chromium, firefox, webkit); duración = suma medida de los 3 navegadores" },
+    { "escenario": "ESC-005", "resultado": "PASS", "intento": 1, "evidencia": "C:\\Sauce-Demo\\qa-ejecucion\\evidencia_ejecucion_intento1.log", "nota": "3/3 pruebas (chromium, firefox, webkit); duración = suma medida de los 3 navegadores" }
   ],
   "datos_ausentes": [
     { "dato": "context.md", "valor": "No declarado" },
-    { "dato": "Entorno (nombre y URL o ruta)", "valor": "No declarado" },
-    { "dato": "Comando o ejecutor de la suite", "valor": "No declarado" },
-    { "dato": "Duración total", "valor": "No declarado" }
+    { "dato": "Alcance (declarado por el usuario)", "valor": "No declarado" }
   ]
 }

@@ -1,0 +1,19 @@
+
+Running 15 tests using 2 workers
+
+[1/15] [chromium] › tests\e2e.spec.ts:12:1 › ESC-001 CP-001: login correcto muestra el inventario
+[2/15] [firefox] › tests\e2e.spec.ts:12:1 › ESC-001 CP-001: login correcto muestra el inventario
+[3/15] [chromium] › tests\e2e.spec.ts:22:1 › ESC-002 CP-002: login inválido muestra mensaje de error y permanece en el login
+[4/15] [firefox] › tests\e2e.spec.ts:22:1 › ESC-002 CP-002: login inválido muestra mensaje de error y permanece en el login
+[5/15] [chromium] › tests\e2e.spec.ts:34:1 › ESC-003 CP-003: logout regresa a la pantalla de login
+[6/15] [firefox] › tests\e2e.spec.ts:34:1 › ESC-003 CP-003: logout regresa a la pantalla de login
+[7/15] [chromium] › tests\e2e.spec.ts:46:1 › ESC-004 CP-004: agregar al carrito actualiza el contador
+[8/15] [chromium] › tests\e2e.spec.ts:55:1 › ESC-005 CP-005: quitar del carrito deja el contador vacío
+[9/15] [firefox] › tests\e2e.spec.ts:46:1 › ESC-004 CP-004: agregar al carrito actualiza el contador
+[10/15] [webkit] › tests\e2e.spec.ts:12:1 › ESC-001 CP-001: login correcto muestra el inventario
+[11/15] [firefox] › tests\e2e.spec.ts:55:1 › ESC-005 CP-005: quitar del carrito deja el contador vacío
+[12/15] [webkit] › tests\e2e.spec.ts:22:1 › ESC-002 CP-002: login inválido muestra mensaje de error y permanece en el login
+[13/15] [webkit] › tests\e2e.spec.ts:34:1 › ESC-003 CP-003: logout regresa a la pantalla de login
+[14/15] [webkit] › tests\e2e.spec.ts:46:1 › ESC-004 CP-004: agregar al carrito actualiza el contador
+[15/15] [webkit] › tests\e2e.spec.ts:55:1 › ESC-005 CP-005: quitar del carrito deja el contador vacío
+  15 passed (29.3s)

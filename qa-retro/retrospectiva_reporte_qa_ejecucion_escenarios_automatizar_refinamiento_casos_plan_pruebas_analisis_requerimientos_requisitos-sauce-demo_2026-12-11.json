@@ -1,39 +1,73 @@
 {
   "etapa": "retro",
-  "origen": "C:\\Sauce-Demo\\qa-reporte\\reporte_qa_ejecucion_escenarios_automatizar_refinamiento_casos_plan_pruebas_analisis_requerimientos_requisitos-sauce-demo_2026-12-11.json",
+  "origen": "C:\\Sauce-Demo\\qa-reporte\\reporte_qa_ejecucion_escenarios_automatizar_refinamiento_casos_plan_pruebas_analisis_requerimientos_requisitos-sauce-demo_2026-12-11.md",
   "fecha": "2026-12-11",
-  "registro_ejecucion": "C:\\Sauce-Demo\\qa-ejecucion\\ejecucion_escenarios_automatizar_refinamiento_casos_plan_pruebas_analisis_requerimientos_requisitos-sauce-demo_2026-12-11.json",
+  "registro_ejecucion": "C:\\Sauce-Demo\\qa-ejecucion\\ejecucion_escenarios_automatizar_refinamiento_casos_plan_pruebas_analisis_requerimientos_requisitos-sauce-demo.json",
   "comentarios_equipo": "No declarado",
   "resumen": {
-    "porcentaje_pass": 0.0,
-    "recomendacion": "Requiere desbloqueo",
+    "porcentaje_pass": 100.0,
+    "recomendacion": "Apto para continuar",
     "hallazgos_abiertos": 8,
     "escenarios_reintentados": 0
   },
   "funciono": [
-    { "punto": "Integridad del registro de ejecución verificada: pass + fail + error + blocked = alcance_total", "evidencia": "métrica alcance_total = 5 (0 + 0 + 0 + 5)" },
-    { "punto": "Los 5 escenarios del diseño quedaron registrados con resultado, intento y motivo", "evidencia": "ESC-001, ESC-002, ESC-003, ESC-004, ESC-005" },
-    { "punto": "Trazabilidad caso → escenario disponible para 5 de los 7 casos del plan", "evidencia": "CP-001…CP-005 ↔ ESC-001…ESC-005 (mapeo de implementación)" },
-    { "punto": "Los 8 hallazgos del análisis se conservaron abiertos y trazados con veredicto vigente", "evidencia": "GAP-001, GAP-002, GAP-003, GAP-004, RSK-001, RSK-002, AMB-001, AMB-002" },
-    { "punto": "La recomendación se emitió con la precedencia fija de la sección 3.6 y mostró su regla", "evidencia": "métrica recomendación = Requiere desbloqueo (regla 2)" }
+    {
+      "punto": "La suite multi-browser ejecutó los 5 escenarios en chromium, firefox y webkit: 15/15 pruebas PASS en el intento 1",
+      "evidencia": "métrica % PASS 100.0; ESC-001, ESC-002, ESC-003, ESC-004, ESC-005"
+    },
+    {
+      "punto": "Los 5 escenarios aprobados quedaron implementados con trazabilidad ESC→CP en el título de cada test",
+      "evidencia": "ESC-001, ESC-002, ESC-003, ESC-004, ESC-005"
+    },
+    {
+      "punto": "El registro de ejecución pasó la comprobación de integridad: 5 + 0 + 0 + 0 = 5 = alcance_total",
+      "evidencia": "métrica alcance_total 5"
+    }
   ],
   "no_funciono": [
-    { "punto": "Ningún escenario quedó implementado: los 5 figuran no implementado", "evidencia": "ESC-001, ESC-002, ESC-003, ESC-004, ESC-005" },
-    { "punto": "Ejecución totalmente bloqueada: 5 de 5 escenarios en BLOCKED, 0 % PASS", "evidencia": "métrica blocked = 5, porcentaje_pass = 0.0" },
-    { "punto": "Cobertura de implementación 0.0 sobre los 7 casos del plan", "evidencia": "métrica casos_implementados = 0, casos_plan = 7" },
-    { "punto": "2 casos del plan sin escenario en el mapeo de implementación", "evidencia": "CP-006, CP-007" },
-    { "punto": "4 casos del plan quedaron pendientes por requisitos sin resolver", "evidencia": "GAP-002, GAP-003, GAP-004, AMB-001" }
+    {
+      "punto": "La cobertura frente al plan quedó en 71.4 %: CP-006 y CP-007 no tienen escenario implementado",
+      "evidencia": "métrica cobertura 71.4; CP-006, CP-007"
+    },
+    {
+      "punto": "Los 8 hallazgos de análisis siguen abiertos con veredicto Requiere Aclaración del Negocio",
+      "evidencia": "GAP-001, GAP-002, GAP-003, GAP-004, RSK-001, RSK-002, AMB-001, AMB-002"
+    }
   ],
   "causas": [
-    { "efecto": "5 de 5 escenarios en BLOCKED y 0 % PASS", "causa": "No existe suite de pruebas en C:\\Sauce-Demo: la etapa de implementación no escribió código de pruebas", "evidencia": "ESC-001…ESC-005 (nota «No disponible: sin implementación»); mapeo con estado no implementado" },
-    { "efecto": "Veredicto Requiere Aclaración del Negocio con 8 hallazgos abiertos", "causa": "La RF-05 se contradice sobre la duración de la sesión y el negocio aún no respondió la pregunta del análisis", "evidencia": "AMB-001; pregunta PRG-005 sin respuesta" },
-    { "efecto": "CP-006 y CP-007 sin escenario ni cobertura", "causa": "No declarado", "evidencia": "CP-006, CP-007 ausentes del mapeo de implementación" }
+    {
+      "efecto": "CP-006 y CP-007 sin escenario implementado (cobertura 71.4 %)",
+      "causa": "El diseño excluyó esos casos porque declaran flujo No declarado y RF-03 no figura entre los flujos principales de §3 del documento de requisitos; el usuario no declaró el flujo",
+      "evidencia": "CP-006, CP-007 (informe de diseño, casos excluidos y dato ausente «Flujo declarado para RF-03 (Carrito), casos CP-006 y CP-007»)"
+    },
+    {
+      "efecto": "8 hallazgos de análisis sin cerrar",
+      "causa": "Pendiente de verificación: las preguntas PRG-001..PRG-005 al Product Owner siguen sin respuesta declarada",
+      "evidencia": "GAP-001, GAP-002, GAP-003, GAP-004, AMB-001"
+    }
   ],
   "acciones": [
-    { "id": "ACC-001", "accion": "Implementar en C:\\Sauce-Demo una suite que ejecute ESC-001…ESC-005; se comprobará que el siguiente registro de ejecución tenga blocked = 0 y resultados PASS/FAIL en lugar de «No disponible: sin implementación»", "evidencia_id": "ESC-001, ESC-002, ESC-003, ESC-004, ESC-005", "responsable": "No declarado", "fecha": "No declarado" },
-    { "id": "ACC-002", "accion": "Obtener del negocio la respuesta a la contradicción de la RF-05 (pregunta PRG-005); se comprobará que AMB-001 deje de estar abierto o que el veredicto del análisis cambie", "evidencia_id": "AMB-001", "responsable": "No declarado", "fecha": "No declarado" },
-    { "id": "ACC-003", "accion": "Resolver con el Product Owner las preguntas PRG-001…PRG-004; se comprobará que los 4 gaps dejen el estado «pendiente de verificación»", "evidencia_id": "GAP-001", "responsable": "No declarado", "fecha": "No declarado" },
-    { "id": "ACC-004", "accion": "Cubrir CP-006 y CP-007 con escenarios en el diseño; se comprobará que el mapeo de implementación incluya sus ESC-nnn y que casos_plan = casos con escenario", "evidencia_id": "CP-006, CP-007", "responsable": "No declarado", "fecha": "No declarado" }
+    {
+      "id": "ACC-001",
+      "accion": "Obtener del Product Owner la respuesta a PRG-001..PRG-005 y actualizar el informe de análisis; se comprobará cuando el veredicto deje de ser «Requiere Aclaración del Negocio» o los hallazgos cambien de estado",
+      "evidencia_id": "AMB-001",
+      "responsable": "No declarado",
+      "fecha": "No declarado"
+    },
+    {
+      "id": "ACC-002",
+      "accion": "Diseñar, implementar y registrar en el mapeo los escenarios de CP-006 y CP-007; se comprobará cuando la cobertura frente al plan alcance 7 de 7 casos (100.0 %)",
+      "evidencia_id": "métrica cobertura 71.4 (CP-006, CP-007)",
+      "responsable": "No declarado",
+      "fecha": "No declarado"
+    },
+    {
+      "id": "ACC-003",
+      "accion": "Registrar al menos 2 ejecuciones adicionales de la suite en C:\\Sauce-Demo\\qa-ejecucion\\ (hasta 3 por escenario); se comprobará contando registros ejecucion_*.json con intento 2 y 3, lo que permite aplicar la regla de inestabilidad de 3 ejecuciones",
+      "evidencia_id": "métrica escenarios_reintentados 0",
+      "responsable": "No declarado",
+      "fecha": "No declarado"
+    }
   ],
   "datos_ausentes": [
     { "dato": "Comentarios del equipo", "valor": "No declarado" },

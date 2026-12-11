@@ -1,0 +1,13 @@
+{
+  "name": "saucedemo-e2e-suite",
+  "version": "1.0.0",
+  "description": "Suite E2E de Sauce Demo — casos CP-001..CP-005 / escenarios ESC-001..ESC-005 del ciclo de QA",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "test:report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.0"
+  }
+}
